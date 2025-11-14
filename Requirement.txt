@@ -1,0 +1,1 @@
+pip install gradio opencv-python scikit-learn numpy Pillow joblib torch torchvision torchaudio # Or tensorflow
